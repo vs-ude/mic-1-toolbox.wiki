@@ -3,6 +3,7 @@ Web-based Mic-1 emulator.
 
 # Pre-installation requirements 
 * Git 
+* Node.js
 
 # Installation instructions for Windows 
 1. Go to https://github.com/vs-ude/mic-1-toolbox
