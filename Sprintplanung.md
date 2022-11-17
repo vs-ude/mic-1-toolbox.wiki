@@ -1,7 +1,7 @@
 ## Sprint 3
 
 - 18.11.22 - 1.12.22
-- xx Pkt.
+- 34 Pkt. + x
 
 ## Sprint 2
 
