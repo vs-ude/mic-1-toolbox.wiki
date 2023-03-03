@@ -1,6 +1,6 @@
 # IJVM Macroassembler Compiler
 ## Tokenizer
-![Screenshot from 2023-02-12 15-54-47](https://user-images.githubusercontent.com/33101574/218318489-0a15ca3b-7a0b-4e80-8294-046c6a4a8a37.png)
+<img src="https://user-images.githubusercontent.com/33101574/222805735-581f4be4-b4db-40f8-9f14-e96ee65de7a2.jpg" height="1500">
 
 ## Compiler
 _Coming soon._
