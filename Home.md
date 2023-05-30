@@ -36,7 +36,11 @@ Register Visualization on the left side is showing wrong results when program is
 
 ## Team
 Yasin Kavuk (Developer)
+
 Max Brockmann (Developer)
+
 Ha Tran (Developer)
+
 Jonas Doese (Supervision)
+
 Oskar Carl (Supervision)
